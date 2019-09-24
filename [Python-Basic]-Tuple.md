@@ -18,6 +18,7 @@ t1[0] = 3 >>>오류!
 튜플 풀기 
 myT=('one', 'two', 'three')
 a, b, c = myT
+
 결과 >>>a, b, c에 각각 'one', 'two', 'three'가 저장 됨 
 
 ## Swap 변수값 교환
