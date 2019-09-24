@@ -36,4 +36,24 @@ for문에 바로 사용 가능
 
 ## Key, Value 쌍 얻기
 > a.items()
+[( , ), ( , ),...]
+
+## 삭제 
+> a.clear()
+
+## Key로 Value 얻기
+> dic.get('key값')
+
+결과 >> value
+
+## dictionary안에 있니? 없니?
+> 'key이름' in dic
+
+> 'key이름' not in dic
+
+결과는 True or False
+
+## 정렬하기 
+> 다시
+
  
