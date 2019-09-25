@@ -71,4 +71,5 @@ for word1 in document1:
         word_counts1[word1] = 1
 word_counts1 
 ```
+
  
