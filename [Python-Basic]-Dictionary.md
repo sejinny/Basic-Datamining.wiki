@@ -56,4 +56,19 @@ for문에 바로 사용 가능
 ## 정렬하기 
 > 다시
 
+# Dictionary 와 내장 함수
+## defaultdict 함수
+ex)단어 빈도수 새기 
+
+단어 key로 빈도수 value
+```
+document1=["count"] 
+word_counts1 = {} 
+for word1 in document1: 
+    if word1 in word_counts1: 
+        word_counts1[word1] += 1 
+    else:
+        word_counts1[word1] = 1
+word_counts1 
+```
  
