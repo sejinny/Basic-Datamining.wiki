@@ -62,7 +62,7 @@ def mul2(num):
 def aFun(bFun):
     return bFun(2)
 
->>> aFun(mul2) #4
+>>>aFun(mul2) #4
 
 
 ### 함수의 파라메타에 default값을 정할 수 있음
